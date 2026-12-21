@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#07111d">
+  <meta name="description" content="E-MOBILITY SELECTは、電動自転車・電動キックボード・シニアカー・小型電動モビリティの選び方と比較ポイントを紹介する情報サイトです。">
+  <title>E-MOBILITY SELECT｜次世代モビリティを、もっとスマートに。</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+  <a class="brand" href="#top" aria-label="E-MOBILITY SELECT ホーム">
+    <span class="brand-mark">E<span>·</span>M</span>
+    <span class="brand-name">E-MOBILITY <b>SELECT</b></span>
+  </a>
+  <button class="menu-toggle" id="menuToggle" aria-label="メニューを開く" aria-expanded="false">☰</button>
+  <nav class="nav" id="nav">
+    <a href="#categories">CATEGORY</a>
+    <a href="#guide">GUIDE</a>
+    <a href="#catalog">SELECT</a>
+    <a href="#about">ABOUT</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-grid"></div>
+    <div class="hero-content">
+      <p class="eyebrow"><span class="pulse"></span> THE NEXT WAY TO MOVE</p>
+      <h1>MOVE<br><em>BEYOND</em><br>ORDINARY.</h1>
+      <p class="hero-ja">次世代の移動を、もっとスマートに。</p>
+      <p class="hero-copy">毎日の移動から、新しいライフスタイルまで。<br>あなたに合う電動モビリティ選びをサポートします。</p>
+      <a class="primary-btn" href="#categories">EXPLORE MOBILITY <span>↗</span></a>
+    </div>
+    <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+    <div class="hero-side-note">ELECTRIC / URBAN / FUTURE</div>
+    <div class="hero-bottom"><span>01 — MOBILITY REDEFINED</span><span>SCROLL TO DISCOVER ↓</span></div>
+  </section>
+
+  <section class="ticker" aria-label="サイトのテーマ">
+    <div>RIDE SMARTER <b>✳</b> LIVE LIGHTER <b>✳</b> MOVE FREELY <b>✳</b> RIDE SMARTER <b>✳</b> LIVE LIGHTER <b>✳</b> MOVE FREELY <b>✳</b></div>
+  </section>
+
+  <section class="section categories" id="categories">
+    <div class="section-head">
+      <div><p class="eyebrow">01 / CATEGORY</p><h2>Find your<br><em>mobility.</em></h2></div>
+      <p class="section-intro">移動の目的やライフスタイルに合わせて、<br>4つのカテゴリーから探せます。</p>
+    </div>
+    <div class="category-grid">
+      <a class="category-card cat-bike" href="#catalog" data-filter-link="ebike">
+        <div class="cat-number">01</div><div class="cat-symbol">E—BIKE</div>
+        <div class="cat-bottom"><h3>電動アシスト<br>自転車・E-BIKE</h3><span>↗</span></div>
+      </a>
+      <a class="category-card cat-scooter" href="#catalog" data-filter-link="scooter">
+        <div class="cat-number">02</div><div class="cat-symbol">E—SCOOTER</div>
+        <div class="cat-bottom"><h3>電動<br>キックボード</h3><span>↗</span></div>
+      </a>
+      <a class="category-card cat-care" href="#catalog" data-filter-link="care">
+        <div class="cat-number">03</div><div class="cat-symbol">CARE</div>
+        <div class="cat-bottom"><h3>シニアカー・<br>電動カート</h3><span>↗</span></div>
+      </a>
+      <a class="category-card cat-compact" href="#catalog" data-filter-link="compact">
+        <div class="cat-number">04</div><div class="cat-symbol">COMPACT EV</div>
+        <div class="cat-bottom"><h3>小型電動<br>モビリティ</h3><span>↗</span></div>
+      </a>
+    </div>
+  </section>
+
+  <section class="feature-band" id="guide">
+    <div class="feature-visual"><div class="feature-ring"></div><div class="feature-label">SMART<br>CHOICE<br>STARTS<br>HERE.</div><span class="feature-index">GUIDE / 001</span></div>
+    <div class="feature-text">
+      <p class="eyebrow">02 / BUYING GUIDE</p>
+      <h2>選ぶ前に、<br><em>知っておきたい。</em></h2>
+      <p>見た目や価格だけで決めず、使う場所・走行距離・保管場所・安全装備・法令上の区分まで確認することが大切です。</p>
+      <div class="guide-list">
+        <a href="#guide-usage"><span>01</span><b>用途から考える</b><i>↗</i></a>
+        <a href="#guide-safety"><span>02</span><b>安全性を確認する</b><i>↗</i></a>
+        <a href="#guide-law"><span>03</span><b>ルール・必要条件を確認する</b><i>↗</i></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section catalog-section" id="catalog">
+    <div class="section-head">
+      <div><p class="eyebrow">03 / CURATED SELECT</p><h2>Explore the<br><em>possibilities.</em></h2></div>
+      <p class="section-intro">カテゴリーやキーワードで、気になるモビリティを探せます。<br>掲載商品は確認できた情報から順次追加します。</p>
+    </div>
+    <div class="catalog-tools">
+      <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="商品名・用途・キーワードで検索" aria-label="商品を検索"></label>
+      <select id="categoryFilter" aria-label="カテゴリーで絞り込む">
+        <option value="all">すべてのカテゴリー</option>
+        <option value="ebike">電動自転車・E-BIKE</option>
+        <option value="scooter">電動キックボード</option>
+        <option value="care">シニアカー・電動カート</option>
+        <option value="compact">小型電動モビリティ</option>
+      </select>
+    </div>
+    <div class="catalog-grid" id="catalogGrid"></div>
+    <p class="catalog-note" id="catalogNote">商品情報は確認後に掲載します。現在は商品登録用のテンプレートを表示しています。</p>
+  </section>
+
+  <section class="guide-detail section" id="about">
+    <p class="eyebrow">04 / THE SMART CHECKLIST</p>
+    <h2>購入前にチェックする<br><em>3つのポイント。</em></h2>
+    <div class="detail-grid">
+      <article id="guide-usage"><span>01 / PURPOSE</span><h3>どこで、何に使う？</h3><p>通勤・買い物・レジャー・日常の移動など、主な用途を整理。走行する道路や坂道、移動距離も確認しましょう。</p></article>
+      <article id="guide-safety"><span>02 / SAFETY</span><h3>安全装備とサポート</h3><p>ブレーキ、ライト、タイヤ、反射材、安定性、バッテリーの安全性、保証・修理窓口を確認。試乗できる場合は操作感も確かめましょう。</p></article>
+      <article id="guide-law"><span>03 / RULES</span><h3>日本のルールに適合？</h3><p>車両の種類や性能によって、必要な免許・登録・保険・装備・走行場所が異なります。販売店と公的機関の最新案内を必ず確認してください。</p></article>
+    </div>
+  </section>
+
+  <section class="newsletter">
+    <div><p class="eyebrow">STAY IN THE LOOP</p><h2>Move into<br><em>what's next.</em></h2></div>
+    <p>新しい選択肢を、正しい情報とともに。<br>このサイトではカテゴリー別の選び方や比較記事を更新していきます。</p>
+    <a href="#catalog" class="outline-btn">DISCOVER MORE ↗</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <a class="brand" href="#top"><span class="brand-mark">E<span>·</span>M</span><span class="brand-name">E-MOBILITY <b>SELECT</b></span></a>
+  <div class="footer-links"><a href="#about">サイトについて</a><a href="privacy.html">プライバシーポリシー</a><a href="disclosure.html">広告・免責事項</a><a href="contact.html">お問い合わせ</a></div>
+  <p>掲載情報は一般的な情報提供を目的としています。購入・利用前にはメーカーおよび公的機関の最新情報をご確認ください。</p>
+  <small>© 2026 E-MOBILITY SELECT. ALL RIGHTS RESERVED.</small>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
